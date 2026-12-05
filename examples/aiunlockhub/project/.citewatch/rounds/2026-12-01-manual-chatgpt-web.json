@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-01-manual-chatgpt-web",
+  "date": "2026-12-01",
+  "channel": "manual:chatgpt-web",
+  "platform": "chatgpt",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login incomplete (2FA); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.452Z"
+    }
+  ],
+  "createdAt": "2026-12-05T07:14:42.453Z",
+  "note": "Round 2: login stopped at Google 2FA; questions never asked."
+}

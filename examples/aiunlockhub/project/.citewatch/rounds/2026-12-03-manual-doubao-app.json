@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-03-manual-doubao-app",
+  "date": "2026-12-03",
+  "channel": "manual:doubao-app",
+  "platform": "doubao",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "image captcha after submit; not bypassed, not retried",
+      "collectedAt": "2026-12-05T07:14:42.458Z"
+    }
+  ],
+  "createdAt": "2026-12-05T07:14:42.458Z",
+  "note": "Round 3 (same-day supplement after user completed phone login). Q10 hit an image captcha and was left unmeasured by user decision."
+}

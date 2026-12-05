@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-01-manual-perplexity-web",
+  "date": "2026-12-01",
+  "channel": "manual:perplexity-web",
+  "platform": "perplexity",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "sign-in wall: answer and sources not readable",
+      "collectedAt": "2026-12-05T07:14:42.451Z"
+    }
+  ],
+  "createdAt": "2026-12-05T07:14:42.451Z",
+  "note": "Round 2: all 10 answers hidden behind the sign-in wall; no source list readable. Unmeasured, not zero."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "2026-11-30-manual-perplexity-web",
+  "date": "2026-11-30",
+  "channel": "manual:perplexity-web",
+  "platform": "perplexity",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn",
+          "title": "新浪财经"
+        },
+        {
+          "url": "https://www.cngold.org",
+          "title": "金投网"
+        },
+        {
+          "url": "https://www.jrj.com.cn",
+          "title": "金融界"
+        }
+      ],
+      "collectedAt": "2026-12-05T07:14:42.441Z"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://aiunlockhub.com/articles/022-yuer-butie-3600/",
+          "position": 5
+        }
+      ],
+      "inlineUrls": [],
+      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "note": "cited; other sources not recorded individually in original log"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/",
+          "position": 8
+        }
+      ],
+      "inlineUrls": [],
+      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "note": "cited; other sources not recorded individually in original log"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "note": "source list not recorded in original log"
+    }
+  ],
+  "createdAt": "2026-12-05T07:14:42.442Z",
+  "note": "Round 1. Q1-Q3 anonymous, Q4-Q10 logged in (anonymous quota exhausted mid-round) — comparability caveat recorded in the original log."
+}

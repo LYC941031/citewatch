@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-05-manual-doubao-app",
+  "date": "2026-12-05",
+  "channel": "manual:doubao-app",
+  "platform": "doubao",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "note": "source list not recorded in original log"
+    }
+  ],
+  "createdAt": "2026-12-05T07:14:42.461Z",
+  "note": "Round 4. All 10 questions measured this round."
+}

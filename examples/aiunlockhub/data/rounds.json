@@ -1,0 +1,902 @@
+[
+  {
+    "platformLabel": "perplexity-web",
+    "date": "2026-11-30",
+    "note": "Round 1. Q1-Q3 anonymous, Q4-Q10 logged in (anonymous quota exhausted mid-round) — comparability caveat recorded in the original log.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://finance.sina.com.cn",
+            "title": "新浪财经"
+          },
+          {
+            "url": "https://www.cngold.org",
+            "title": "金投网"
+          },
+          {
+            "url": "https://www.jrj.com.cn",
+            "title": "金融界"
+          }
+        ]
+      },
+      {
+        "questionId": "q02",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q03",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q04",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q05",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q06",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q07",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://aiunlockhub.com/articles/022-yuer-butie-3600/",
+            "position": 5
+          }
+        ],
+        "inlineUrls": [],
+        "note": "cited; other sources not recorded individually in original log"
+      },
+      {
+        "questionId": "q08",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q09",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/",
+            "position": 8
+          }
+        ],
+        "inlineUrls": [],
+        "note": "cited; other sources not recorded individually in original log"
+      },
+      {
+        "questionId": "q10",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      }
+    ]
+  },
+  {
+    "platformLabel": "chatgpt-web",
+    "date": "2026-11-30",
+    "note": "Round 1. Logged-in free account with web search.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q02",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q03",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://www.gold.org",
+            "title": "世界黄金协会"
+          }
+        ],
+        "note": "log records World Gold Council as the source; full source list not recorded"
+      },
+      {
+        "questionId": "q04",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q05",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q06",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q07",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q08",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q09",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q10",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      }
+    ]
+  },
+  {
+    "platformLabel": "doubao-app",
+    "date": "2026-11-30",
+    "note": "Round 1. Logged in, auto web search.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://www.eastmoney.com",
+            "title": "东方财富"
+          },
+          {
+            "url": "https://www.cngold.org",
+            "title": "金投网"
+          }
+        ]
+      },
+      {
+        "questionId": "q02",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q03",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q04",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q05",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q06",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q07",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q08",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q09",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q10",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      }
+    ]
+  },
+  {
+    "platformLabel": "perplexity-web",
+    "date": "2026-12-01",
+    "note": "Round 2: all 10 answers hidden behind the sign-in wall; no source list readable. Unmeasured, not zero.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      },
+      {
+        "questionId": "q02",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      },
+      {
+        "questionId": "q03",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      },
+      {
+        "questionId": "q04",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      },
+      {
+        "questionId": "q05",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      },
+      {
+        "questionId": "q06",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      },
+      {
+        "questionId": "q07",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      },
+      {
+        "questionId": "q08",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      },
+      {
+        "questionId": "q09",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      },
+      {
+        "questionId": "q10",
+        "status": "blocked",
+        "sources": [],
+        "error": "sign-in wall: answer and sources not readable"
+      }
+    ]
+  },
+  {
+    "platformLabel": "chatgpt-web",
+    "date": "2026-12-01",
+    "note": "Round 2: login stopped at Google 2FA; questions never asked.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      },
+      {
+        "questionId": "q02",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      },
+      {
+        "questionId": "q03",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      },
+      {
+        "questionId": "q04",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      },
+      {
+        "questionId": "q05",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      },
+      {
+        "questionId": "q06",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      },
+      {
+        "questionId": "q07",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      },
+      {
+        "questionId": "q08",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      },
+      {
+        "questionId": "q09",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      },
+      {
+        "questionId": "q10",
+        "status": "blocked",
+        "sources": [],
+        "error": "login incomplete (2FA); question not asked"
+      }
+    ]
+  },
+  {
+    "platformLabel": "doubao-app",
+    "date": "2026-12-01",
+    "note": "Round 2: region/login wall; questions never asked.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      },
+      {
+        "questionId": "q02",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      },
+      {
+        "questionId": "q03",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      },
+      {
+        "questionId": "q04",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      },
+      {
+        "questionId": "q05",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      },
+      {
+        "questionId": "q06",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      },
+      {
+        "questionId": "q07",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      },
+      {
+        "questionId": "q08",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      },
+      {
+        "questionId": "q09",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      },
+      {
+        "questionId": "q10",
+        "status": "blocked",
+        "sources": [],
+        "error": "login wall (region restriction); question not asked"
+      }
+    ]
+  },
+  {
+    "platformLabel": "perplexity-web",
+    "date": "2026-12-03",
+    "note": "Round 3. Logged in.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q02",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q03",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q04",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q05",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://aiunlockhub.com/articles/013-a-gu-1127-dazhang/",
+            "position": 20
+          }
+        ],
+        "inlineUrls": [],
+        "sourceCount": 20,
+        "note": "cited; other sources not recorded individually in original log"
+      },
+      {
+        "questionId": "q06",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q07",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://aiunlockhub.com/articles/022-yuer-butie-3600/",
+            "position": 5
+          }
+        ],
+        "inlineUrls": [
+          "https://aiunlockhub.com/articles/022-yuer-butie-3600/"
+        ],
+        "sourceCount": 10,
+        "note": "cited; other sources not recorded individually in original log"
+      },
+      {
+        "questionId": "q08",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q09",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/",
+            "position": 3
+          }
+        ],
+        "inlineUrls": [
+          "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/"
+        ],
+        "sourceCount": 10,
+        "note": "cited; other sources not recorded individually in original log"
+      },
+      {
+        "questionId": "q10",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      }
+    ]
+  },
+  {
+    "platformLabel": "chatgpt-web",
+    "date": "2026-12-03",
+    "note": "Round 3. Logged-in free account.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q02",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q03",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://www.gold.org",
+            "title": "世界黄金协会"
+          }
+        ],
+        "note": "log records World Gold Council as the source; full source list not recorded"
+      },
+      {
+        "questionId": "q04",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q05",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q06",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q07",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q08",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q09",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q10",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      }
+    ]
+  },
+  {
+    "platformLabel": "doubao-app",
+    "date": "2026-12-03",
+    "note": "Round 3 (same-day supplement after user completed phone login). Q10 hit an image captcha and was left unmeasured by user decision.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q02",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q03",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q04",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q05",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q06",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q07",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q08",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q09",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q10",
+        "status": "blocked",
+        "sources": [],
+        "error": "image captcha after submit; not bypassed, not retried"
+      }
+    ]
+  },
+  {
+    "platformLabel": "perplexity-web",
+    "date": "2026-12-05",
+    "note": "Round 4. Q10 blocked by the free search limit.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q02",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q03",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q04",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q05",
+        "status": "ok",
+        "sources": [],
+        "sourceCount": 12,
+        "note": "12 sources recorded in log; brand not among them; individual sources not recorded"
+      },
+      {
+        "questionId": "q06",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q07",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://aiunlockhub.com/articles/022-yuer-butie-3600/",
+            "position": 3
+          }
+        ],
+        "inlineUrls": [
+          "https://aiunlockhub.com/articles/022-yuer-butie-3600/"
+        ],
+        "sourceCount": 10,
+        "note": "cited; other sources not recorded individually in original log"
+      },
+      {
+        "questionId": "q08",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q09",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/",
+            "position": 7
+          }
+        ],
+        "inlineUrls": [
+          "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/"
+        ],
+        "sourceCount": 10,
+        "note": "cited; other sources not recorded individually in original log"
+      },
+      {
+        "questionId": "q10",
+        "status": "blocked",
+        "sources": [],
+        "error": "free search limit reached; not bypassed, not retried"
+      }
+    ]
+  },
+  {
+    "platformLabel": "chatgpt-web",
+    "date": "2026-12-05",
+    "note": "Round 4. Logged-in free account.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q02",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q03",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://www.gold.org",
+            "title": "世界黄金协会"
+          }
+        ],
+        "note": "log records World Gold Council as the source; full source list not recorded"
+      },
+      {
+        "questionId": "q04",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q05",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q06",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q07",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q08",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q09",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q10",
+        "status": "ok",
+        "sources": [
+          {
+            "url": "https://ahrefs.com",
+            "title": "Ahrefs"
+          }
+        ],
+        "note": "log records Ahrefs original research among the sources; full source list not recorded"
+      }
+    ]
+  },
+  {
+    "platformLabel": "doubao-app",
+    "date": "2026-12-05",
+    "note": "Round 4. All 10 questions measured this round.",
+    "entries": [
+      {
+        "questionId": "q01",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q02",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q03",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q04",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q05",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q06",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q07",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q08",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q09",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      },
+      {
+        "questionId": "q10",
+        "status": "ok",
+        "sources": [],
+        "note": "source list not recorded in original log"
+      }
+    ]
+  }
+]

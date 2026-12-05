@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-01-manual-doubao-app",
+  "date": "2026-12-01",
+  "channel": "manual:doubao-app",
+  "platform": "doubao",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "blocked",
+      "sources": [],
+      "error": "login wall (region restriction); question not asked",
+      "collectedAt": "2026-12-05T07:14:42.454Z"
+    }
+  ],
+  "createdAt": "2026-12-05T07:14:42.455Z",
+  "note": "Round 2: region/login wall; questions never asked."
+}

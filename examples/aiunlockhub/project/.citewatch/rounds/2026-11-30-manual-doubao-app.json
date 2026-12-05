@@ -1,0 +1,99 @@
+{
+  "id": "2026-11-30-manual-doubao-app",
+  "date": "2026-11-30",
+  "channel": "manual:doubao-app",
+  "platform": "doubao",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://www.eastmoney.com",
+          "title": "东方财富"
+        },
+        {
+          "url": "https://www.cngold.org",
+          "title": "金投网"
+        }
+      ],
+      "collectedAt": "2026-12-05T07:14:42.450Z"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.450Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.450Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.450Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.450Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.450Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.450Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.450Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.450Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.450Z",
+      "note": "source list not recorded in original log"
+    }
+  ],
+  "createdAt": "2026-12-05T07:14:42.450Z",
+  "note": "Round 1. Logged in, auto web search."
+}

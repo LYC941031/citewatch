@@ -1,0 +1,303 @@
+{
+  "continuity": {
+    "observableDates": [
+      "2026-11-30",
+      "2026-12-03",
+      "2026-12-05"
+    ],
+    "citedDates": [
+      "2026-11-30",
+      "2026-12-03",
+      "2026-12-05"
+    ],
+    "perPage": [
+      {
+        "key": "https://aiunlockhub.com/articles/022-yuer-butie-3600",
+        "kind": "page",
+        "citedDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 1
+      },
+      {
+        "key": "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan",
+        "kind": "page",
+        "citedDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 1
+      },
+      {
+        "key": "https://aiunlockhub.com/articles/013-a-gu-1127-dazhang",
+        "kind": "page",
+        "citedDates": [
+          "2026-12-03"
+        ],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 0.3333333333333333
+      }
+    ],
+    "perQuestion": [
+      {
+        "key": "q01",
+        "kind": "question",
+        "citedDates": [],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 0
+      },
+      {
+        "key": "q02",
+        "kind": "question",
+        "citedDates": [],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 0
+      },
+      {
+        "key": "q03",
+        "kind": "question",
+        "citedDates": [],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 0
+      },
+      {
+        "key": "q04",
+        "kind": "question",
+        "citedDates": [],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 0
+      },
+      {
+        "key": "q05",
+        "kind": "question",
+        "citedDates": [
+          "2026-12-03"
+        ],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 0.3333333333333333
+      },
+      {
+        "key": "q06",
+        "kind": "question",
+        "citedDates": [],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 0
+      },
+      {
+        "key": "q07",
+        "kind": "question",
+        "citedDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 1
+      },
+      {
+        "key": "q08",
+        "kind": "question",
+        "citedDates": [],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 0
+      },
+      {
+        "key": "q09",
+        "kind": "question",
+        "citedDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 1
+      },
+      {
+        "key": "q10",
+        "kind": "question",
+        "citedDates": [],
+        "observableDates": [
+          "2026-11-30",
+          "2026-12-03",
+          "2026-12-05"
+        ],
+        "ratio": 0
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "id": "2026-11-30-manual-chatgpt-web",
+      "date": "2026-11-30",
+      "channel": "manual:chatgpt-web",
+      "platform": "chatgpt",
+      "questions": 10,
+      "ok": 10,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2026-11-30-manual-doubao-app",
+      "date": "2026-11-30",
+      "channel": "manual:doubao-app",
+      "platform": "doubao",
+      "questions": 10,
+      "ok": 10,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2026-11-30-manual-perplexity-web",
+      "date": "2026-11-30",
+      "channel": "manual:perplexity-web",
+      "platform": "perplexity",
+      "questions": 10,
+      "ok": 10,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2026-12-01-manual-chatgpt-web",
+      "date": "2026-12-01",
+      "channel": "manual:chatgpt-web",
+      "platform": "chatgpt",
+      "questions": 10,
+      "ok": 0,
+      "blocked": 10,
+      "error": 0
+    },
+    {
+      "id": "2026-12-01-manual-doubao-app",
+      "date": "2026-12-01",
+      "channel": "manual:doubao-app",
+      "platform": "doubao",
+      "questions": 10,
+      "ok": 0,
+      "blocked": 10,
+      "error": 0
+    },
+    {
+      "id": "2026-12-01-manual-perplexity-web",
+      "date": "2026-12-01",
+      "channel": "manual:perplexity-web",
+      "platform": "perplexity",
+      "questions": 10,
+      "ok": 0,
+      "blocked": 10,
+      "error": 0
+    },
+    {
+      "id": "2026-12-03-manual-chatgpt-web",
+      "date": "2026-12-03",
+      "channel": "manual:chatgpt-web",
+      "platform": "chatgpt",
+      "questions": 10,
+      "ok": 10,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2026-12-03-manual-doubao-app",
+      "date": "2026-12-03",
+      "channel": "manual:doubao-app",
+      "platform": "doubao",
+      "questions": 10,
+      "ok": 9,
+      "blocked": 1,
+      "error": 0
+    },
+    {
+      "id": "2026-12-03-manual-perplexity-web",
+      "date": "2026-12-03",
+      "channel": "manual:perplexity-web",
+      "platform": "perplexity",
+      "questions": 10,
+      "ok": 10,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2026-12-05-manual-chatgpt-web",
+      "date": "2026-12-05",
+      "channel": "manual:chatgpt-web",
+      "platform": "chatgpt",
+      "questions": 10,
+      "ok": 10,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2026-12-05-manual-doubao-app",
+      "date": "2026-12-05",
+      "channel": "manual:doubao-app",
+      "platform": "doubao",
+      "questions": 10,
+      "ok": 10,
+      "blocked": 0,
+      "error": 0
+    },
+    {
+      "id": "2026-12-05-manual-perplexity-web",
+      "date": "2026-12-05",
+      "channel": "manual:perplexity-web",
+      "platform": "perplexity",
+      "questions": 10,
+      "ok": 9,
+      "blocked": 1,
+      "error": 0
+    }
+  ]
+}

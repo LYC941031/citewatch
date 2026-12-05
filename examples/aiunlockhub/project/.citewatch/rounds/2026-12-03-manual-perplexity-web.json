@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-03-manual-perplexity-web",
+  "date": "2026-12-03",
+  "channel": "manual:perplexity-web",
+  "platform": "perplexity",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://aiunlockhub.com/articles/013-a-gu-1127-dazhang/",
+          "position": 20
+        }
+      ],
+      "inlineUrls": [],
+      "sourceCount": 20,
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "cited; other sources not recorded individually in original log"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://aiunlockhub.com/articles/022-yuer-butie-3600/",
+          "position": 5
+        }
+      ],
+      "inlineUrls": [
+        "https://aiunlockhub.com/articles/022-yuer-butie-3600/"
+      ],
+      "sourceCount": 10,
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "cited; other sources not recorded individually in original log"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/",
+          "position": 3
+        }
+      ],
+      "inlineUrls": [
+        "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/"
+      ],
+      "sourceCount": 10,
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "cited; other sources not recorded individually in original log"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-05T07:14:42.456Z",
+      "note": "source list not recorded in original log"
+    }
+  ],
+  "createdAt": "2026-12-05T07:14:42.456Z",
+  "note": "Round 3. Logged in."
+}
