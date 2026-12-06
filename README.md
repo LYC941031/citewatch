@@ -12,7 +12,7 @@ CLI, all running locally on your own API keys.
 
 Most tools score your site's *readiness* or scrape consumer apps
 through grey-area services. citewatch measures **actual citation
-outcomes over time**, with a methodology extracted from four rounds
+outcomes over time**, with a methodology extracted from five rounds
 of real retests against production engines:
 
 - **Per-channel denominators, never merged.** `api:perplexity-sonar`
@@ -34,19 +34,23 @@ of real retests against production engines:
 
 ## See it on real data
 
-[`examples/aiunlockhub/`](examples/aiunlockhub/) contains four real
-retest rounds (2025-11-30 → 2025-12-05) measuring a live content
-site across Perplexity, ChatGPT and Doubao — including the round
-where every platform was behind a login wall. The generated report
-reproduces the hand-kept log exactly:
+[`examples/aiunlockhub/`](examples/aiunlockhub/) contains five real
+retest rounds (2026-11-30 → 2026-12-06, a full 7-day test) measuring
+a live content site across Perplexity, ChatGPT and Doubao — including
+the round where every platform was behind a login wall. The generated
+report reproduces the hand-kept log exactly:
 
-- Observable days: **3** (the fully blocked 2025-12-01 round is
+- Observable days: **4** (the fully blocked 2026-12-01 round is
   excluded, not zeroed)
-- Page 022 (childcare subsidy guide): cited **3/3** observable days,
-  position improving 5 → 5 → 3, upgraded from list-only to inline
-- Page 035 (gold futures V-reversal): cited **3/3**
-- Page 013 (A-share rally): cited **1/3** — appeared once at
-  position 20/20, gone next round
+- Perplexity total: **9/39 = 23.1%** cited (ChatGPT 0/40, Doubao
+  0/39 — every citation came from Perplexity)
+- Page 035 (gold futures V-reversal): cited **4/4** observable days,
+  inline every time after round 1
+- Page 022 (childcare subsidy guide): cited **3/4**, position
+  improving 5 → 5 → 3 and upgrading from list-only to inline —
+  then dropping out in the final round
+- Page 013 (A-share rally): cited **2/4** — source-list only both
+  times (20/20, then 10/11), never inline
 
 Run it yourself: `npm run demo`.
 
@@ -118,7 +122,7 @@ surfaces, and every report says so. See
 ## Cost
 
 citewatch is free. API runs cost your provider's prices (≈ $0.28
-per 30-question Perplexity round at the 2025-12-05 verified table);
+per 30-question Perplexity round at the 2026-12-05 verified table);
 every run prints an estimate first and requires confirmation. See
 [docs/pricing.md](docs/pricing.md).
 

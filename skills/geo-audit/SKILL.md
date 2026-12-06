@@ -8,7 +8,7 @@ license: MIT
 
 You are running an AI-citation measurement. The value of the result is
 entirely in its methodology — a sloppy number is worse than no number.
-Follow the discipline below exactly; it comes from 4 rounds of real
+Follow the discipline below exactly; it comes from 5 rounds of real
 retests against production engines.
 
 ## Non-negotiable methodology

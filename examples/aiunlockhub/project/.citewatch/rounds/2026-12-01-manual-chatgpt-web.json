@@ -11,7 +11,7 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     },
     {
       "questionId": "q02",
@@ -19,7 +19,7 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     },
     {
       "questionId": "q03",
@@ -27,7 +27,7 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     },
     {
       "questionId": "q04",
@@ -35,7 +35,7 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     },
     {
       "questionId": "q05",
@@ -43,7 +43,7 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     },
     {
       "questionId": "q06",
@@ -51,7 +51,7 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     },
     {
       "questionId": "q07",
@@ -59,7 +59,7 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     },
     {
       "questionId": "q08",
@@ -67,7 +67,7 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     },
     {
       "questionId": "q09",
@@ -75,7 +75,7 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     },
     {
       "questionId": "q10",
@@ -83,9 +83,9 @@
       "status": "blocked",
       "sources": [],
       "error": "login incomplete (2FA); question not asked",
-      "collectedAt": "2026-12-05T07:14:42.452Z"
+      "collectedAt": "2026-12-06T02:49:05.212Z"
     }
   ],
-  "createdAt": "2026-12-05T07:14:42.453Z",
+  "createdAt": "2026-12-06T02:49:05.214Z",
   "note": "Round 2: login stopped at Google 2FA; questions never asked."
 }

@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-06-manual-perplexity-web",
+  "date": "2026-12-06",
+  "channel": "manual:perplexity-web",
+  "platform": "perplexity",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://aiunlockhub.com/articles/013-a-gu-1127-dazhang/",
+          "position": 10
+        }
+      ],
+      "inlineUrls": [],
+      "sourceCount": 11,
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "cited, source-list only (no inline marker); other sources not recorded individually in original log"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "not cited this round (022 cited in rounds 1/3/4, dropped out in round 5); source list not recorded in original log"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/",
+          "position": 6
+        }
+      ],
+      "inlineUrls": [
+        "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/"
+      ],
+      "sourceCount": 10,
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "cited; other sources not recorded individually in original log"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.225Z",
+      "note": "free-search-limit popup shown, but answer generated in full and readable; counted as measured; source list not recorded in original log"
+    }
+  ],
+  "createdAt": "2026-12-06T02:49:05.225Z",
+  "note": "Round 5 (final). Q10: free-search-limit popup appeared but the answer completed in full and was readable; all 10 measured, nothing bypassed or retried."
+}

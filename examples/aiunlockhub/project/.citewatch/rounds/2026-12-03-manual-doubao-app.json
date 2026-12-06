@@ -10,7 +10,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "collectedAt": "2026-12-06T02:49:05.219Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -18,7 +18,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "collectedAt": "2026-12-06T02:49:05.219Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -26,7 +26,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "collectedAt": "2026-12-06T02:49:05.219Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -34,7 +34,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "collectedAt": "2026-12-06T02:49:05.219Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -42,7 +42,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "collectedAt": "2026-12-06T02:49:05.219Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -50,7 +50,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "collectedAt": "2026-12-06T02:49:05.219Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -58,7 +58,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "collectedAt": "2026-12-06T02:49:05.219Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -66,7 +66,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "collectedAt": "2026-12-06T02:49:05.219Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -74,7 +74,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.458Z",
+      "collectedAt": "2026-12-06T02:49:05.219Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -83,9 +83,9 @@
       "status": "blocked",
       "sources": [],
       "error": "image captcha after submit; not bypassed, not retried",
-      "collectedAt": "2026-12-05T07:14:42.458Z"
+      "collectedAt": "2026-12-06T02:49:05.219Z"
     }
   ],
-  "createdAt": "2026-12-05T07:14:42.458Z",
+  "createdAt": "2026-12-06T02:49:05.219Z",
   "note": "Round 3 (same-day supplement after user completed phone login). Q10 hit an image captcha and was left unmeasured by user decision."
 }

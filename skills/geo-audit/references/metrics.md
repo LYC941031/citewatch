@@ -55,10 +55,11 @@ tracks, per cited page and per question:
 An **observable day** is a date with at least one `ok` result for that
 question (any channel). A fully blocked day (e.g. every platform
 behind a login wall) is not observable and never enters the
-denominator. A page cited 3/3 observable days is a durable citation;
-1/3 is a one-off that may vanish next round. In citewatch's own demo
-data, two pages held 3/3 across a week while a third appeared once
-and disappeared — exactly the distinction continuity exists to make.
+denominator. A page cited 4/4 observable days is a durable citation;
+1/4 is a one-off that may vanish next round. In citewatch's own demo
+data, one page held 4/4 across the week, a second held 3/4 and
+dropped out in the final round, and a third appeared twice,
+source-list only — exactly the distinction continuity exists to make.
 
 ## Round comparison
 

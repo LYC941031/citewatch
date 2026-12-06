@@ -23,14 +23,14 @@
           "title": "金融界"
         }
       ],
-      "collectedAt": "2026-12-05T07:14:42.441Z"
+      "collectedAt": "2026-12-06T02:49:05.196Z"
     },
     {
       "questionId": "q02",
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "collectedAt": "2026-12-06T02:49:05.196Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -38,7 +38,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "collectedAt": "2026-12-06T02:49:05.196Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -46,7 +46,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "collectedAt": "2026-12-06T02:49:05.196Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -54,7 +54,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "collectedAt": "2026-12-06T02:49:05.196Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -62,7 +62,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "collectedAt": "2026-12-06T02:49:05.196Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -76,7 +76,7 @@
         }
       ],
       "inlineUrls": [],
-      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "collectedAt": "2026-12-06T02:49:05.196Z",
       "note": "cited; other sources not recorded individually in original log"
     },
     {
@@ -84,7 +84,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "collectedAt": "2026-12-06T02:49:05.196Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -98,7 +98,7 @@
         }
       ],
       "inlineUrls": [],
-      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "collectedAt": "2026-12-06T02:49:05.196Z",
       "note": "cited; other sources not recorded individually in original log"
     },
     {
@@ -106,10 +106,10 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.441Z",
+      "collectedAt": "2026-12-06T02:49:05.196Z",
       "note": "source list not recorded in original log"
     }
   ],
-  "createdAt": "2026-12-05T07:14:42.442Z",
+  "createdAt": "2026-12-06T02:49:05.197Z",
   "note": "Round 1. Q1-Q3 anonymous, Q4-Q10 logged in (anonymous quota exhausted mid-round) — comparability caveat recorded in the original log."
 }

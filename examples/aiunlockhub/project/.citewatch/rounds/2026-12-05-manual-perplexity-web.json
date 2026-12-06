@@ -10,7 +10,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.459Z",
+      "collectedAt": "2026-12-06T02:49:05.221Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -18,7 +18,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.459Z",
+      "collectedAt": "2026-12-06T02:49:05.221Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -26,7 +26,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.459Z",
+      "collectedAt": "2026-12-06T02:49:05.221Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -34,7 +34,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.459Z",
+      "collectedAt": "2026-12-06T02:49:05.221Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -43,7 +43,7 @@
       "status": "ok",
       "sources": [],
       "sourceCount": 12,
-      "collectedAt": "2026-12-05T07:14:42.459Z",
+      "collectedAt": "2026-12-06T02:49:05.221Z",
       "note": "12 sources recorded in log; brand not among them; individual sources not recorded"
     },
     {
@@ -51,7 +51,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.459Z",
+      "collectedAt": "2026-12-06T02:49:05.221Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -68,7 +68,7 @@
         "https://aiunlockhub.com/articles/022-yuer-butie-3600/"
       ],
       "sourceCount": 10,
-      "collectedAt": "2026-12-05T07:14:42.459Z",
+      "collectedAt": "2026-12-06T02:49:05.221Z",
       "note": "cited; other sources not recorded individually in original log"
     },
     {
@@ -76,7 +76,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.459Z",
+      "collectedAt": "2026-12-06T02:49:05.221Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -93,7 +93,7 @@
         "https://aiunlockhub.com/articles/035-huangjin-qihuo-v-xing-fanzhuan/"
       ],
       "sourceCount": 10,
-      "collectedAt": "2026-12-05T07:14:42.459Z",
+      "collectedAt": "2026-12-06T02:49:05.221Z",
       "note": "cited; other sources not recorded individually in original log"
     },
     {
@@ -102,9 +102,9 @@
       "status": "blocked",
       "sources": [],
       "error": "free search limit reached; not bypassed, not retried",
-      "collectedAt": "2026-12-05T07:14:42.459Z"
+      "collectedAt": "2026-12-06T02:49:05.221Z"
     }
   ],
-  "createdAt": "2026-12-05T07:14:42.459Z",
+  "createdAt": "2026-12-06T02:49:05.221Z",
   "note": "Round 4. Q10 blocked by the free search limit."
 }

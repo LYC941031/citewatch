@@ -10,7 +10,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -18,7 +18,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -31,7 +31,7 @@
           "title": "世界黄金协会"
         }
       ],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "log records World Gold Council as the source; full source list not recorded"
     },
     {
@@ -39,7 +39,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -47,7 +47,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -55,7 +55,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -63,7 +63,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -71,7 +71,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -79,7 +79,7 @@
       "sampleIndex": 0,
       "status": "ok",
       "sources": [],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "source list not recorded in original log"
     },
     {
@@ -92,10 +92,10 @@
           "title": "Ahrefs"
         }
       ],
-      "collectedAt": "2026-12-05T07:14:42.460Z",
+      "collectedAt": "2026-12-06T02:49:05.222Z",
       "note": "log records Ahrefs original research among the sources; full source list not recorded"
     }
   ],
-  "createdAt": "2026-12-05T07:14:42.460Z",
+  "createdAt": "2026-12-06T02:49:05.222Z",
   "note": "Round 4. Logged-in free account."
 }

@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-06-manual-doubao-app",
+  "date": "2026-12-06",
+  "channel": "manual:doubao-app",
+  "platform": "doubao",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.227Z",
+      "note": "reference list checked in original log; brand not among sources; individual sources not recorded"
+    }
+  ],
+  "createdAt": "2026-12-06T02:49:05.227Z",
+  "note": "Round 5 (final). Every reference list expanded and checked domain by domain; no aiunlockhub.com. Q6/Q10 displayed reference counts (33/29) differed from the expanded lists (22/23); checked against the displayed lists as recorded."
+}

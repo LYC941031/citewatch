@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-06-manual-chatgpt-web",
+  "date": "2026-12-06",
+  "channel": "manual:chatgpt-web",
+  "platform": "chatgpt",
+  "samples": 1,
+  "results": [
+    {
+      "questionId": "q01",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q02",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q03",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://www.gold.org",
+          "title": "世界黄金协会"
+        }
+      ],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "log records World Gold Council as the source; full source list not recorded"
+    },
+    {
+      "questionId": "q04",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q05",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q06",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q07",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [
+        {
+          "url": "https://www.gov.cn",
+          "title": "财政部/gov.cn"
+        }
+      ],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "log records 财政部/gov.cn among the sources; full source list not recorded"
+    },
+    {
+      "questionId": "q08",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q09",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "source list not recorded in original log"
+    },
+    {
+      "questionId": "q10",
+      "sampleIndex": 0,
+      "status": "ok",
+      "sources": [],
+      "collectedAt": "2026-12-06T02:49:05.226Z",
+      "note": "log records Peec AI, SE Ranking and Timmermans data among the sources; URLs not recorded, not reconstructed"
+    }
+  ],
+  "createdAt": "2026-12-06T02:49:05.226Z",
+  "note": "Round 5 (final). Logged-in free account; 0 citations, as in every round."
+}

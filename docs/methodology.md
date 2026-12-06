@@ -1,8 +1,8 @@
 # Methodology
 
 citewatch's methodology was not designed on a whiteboard. It was
-extracted from four rounds of real citation retests run against
-Perplexity, ChatGPT and Doubao in November–December 2025, measuring
+extracted from five rounds of real citation retests run against
+Perplexity, ChatGPT and Doubao in November–December 2026, measuring
 whether a real content site (AI Unlock Hub) gets cited by AI answers.
 Every rule below exists because a round of testing proved it
 necessary. The full demo dataset ships in
@@ -33,10 +33,10 @@ necessary. The full demo dataset ships in
    primary sources without citing you, and sometimes cite you
    without naming you. Both signals are reported, separately.
 6. **Continuity over snapshots.** Cited days ÷ observable days, per
-   page. In the demo: two pages held 3/3 observable days across a
-   week; a third appeared once (source-list position 20/20) and was
-   gone next round. A single-round snapshot cannot tell those apart;
-   continuity can.
+   page. In the demo: one page held 4/4 observable days across the
+   week; a second held 3/4 and dropped out in the final round; a
+   third appeared twice, source-list only (20/20, then 10/11). A
+   single-round snapshot cannot tell those apart; continuity can.
 7. **Raw responses are archived.** Every round stores the raw API
    payloads next to the parsed results, so detection rules can be
    replayed and improved without re-spending API budget.
